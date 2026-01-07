@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "42395446520",
+    "project_id": "notenest-634a9",
+    "storage_bucket": "notenest-634a9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42395446520:android:2114ce1752871454aadf0d",
+        "android_client_info": {
+          "package_name": "com.example.note_nest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDlb-7z-5BusiERiHo0KG9iQC2Xcm4ahE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
